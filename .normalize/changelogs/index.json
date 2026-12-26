@@ -1,6 +1,12 @@
 {
 	"versions": [
 		{
+			"version": "v 0.0.16",
+			"date": "2026-12-26 21:02:39 +0100",
+			"commit_hash": "15cecd2bed9da7c3dac9be6f009fbd7eb04bf526",
+			"changes_count": 2
+		},
+		{
 			"version": "v 0.0.15",
 			"date": "2026-11-27 16:15:51 +0100",
 			"commit_hash": "c8f9fd691076190be1e38633475f5194b5e4f3d8",
